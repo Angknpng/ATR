@@ -2,6 +2,8 @@
 
 Official repository for our **AAAI 2027** paper **“Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection”**.
 
+📄 [arXiv PDF](https://arxiv.org/pdf/2612.28143) · 📚 [Awesome-Unaligned-RGBT-SOD](https://github.com/Angknpng/Awesome-Unaligned-RGBT-SOD)
+
 > 📰 **News** · December 2026  
 > Our paper has been accepted at **AAAI 2027**. We will release the source code here in stages.
 
