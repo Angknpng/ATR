@@ -63,7 +63,6 @@ CUDA_VISIBLE_DEVICES=0,1 torchrun --nproc_per_node=2 train.py "${atr[@]}" \
   --epoch 151 --batchsize 20 --main_loss structure --lambda_ssim 1 --smooth_s1 2
 ```
 
-The [training loss](train.py) differs from Eq. (13). It uses weighted BCE and IoU on all outputs, Dice, smoothness and SSIM on the final output, and a gate regularizer.
 
 ## 📖 Citation
 
