@@ -41,7 +41,7 @@ atr=(--repo_dir /path/to/dinov3 --dino_ckpt /path/to/dinov3_vitb16_pretrain.pth
 
 ### Test and evaluate
 
-📦 **Weights and saliency maps** · [Baidu Netdisk](https://pan.baidu.com/s/1LBQ90mnwnRJM8N-Vl5_SQg?pwd=39dd) · Extraction code `39dd`
+📦 **Weights and saliency maps** · [Google Drive](https://drive.google.com/drive/folders/1Su3fdHUxFEUk2RBT3QIf6F9ivbhk1frj?usp=sharing) · [Baidu Netdisk](https://pan.baidu.com/s/1LBQ90mnwnRJM8N-Vl5_SQg?pwd=39dd) · Extraction code `39dd`
 
 - Save the checkpoint from `Params` as `weights/ATR_DINOv3_B.pth`.
 - To evaluate the released maps, copy the dataset folders from `Prediction` into `predictions/` and skip `test.py`. Evaluation still loads ATR for timing.
